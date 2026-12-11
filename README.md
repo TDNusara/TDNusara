@@ -1,14 +1,37 @@
-# Hey there! 👋 I'm Nusara Nuwanupul
 
-### 💻 Software Developer | Full-Stack Developer
+<!-- ================= HEADER ================= -->
 
-I'm a Computer Science and Technology undergraduate at **Uva Wellassa University**, passionate about designing, developing, and building innovative software solutions.
+<div align="center">
 
-I enjoy exploring new technologies, solving real-world problems, and turning ideas into functional applications. My development interests span full-stack applications, backend systems, and database design.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:004aad,100:007bff&height=200&section=header&text=Nusara%20Nuwanupul&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17" />
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Software+Developer;Java+%7C+Python+%7C+JavaScript;Backend+%26+API+Development;Always+Learning+New+Technologies" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/nusara-nuwanupul">
+    <img src="https://img.shields.io/badge/LinkedIn-004aad?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://nusarabiz.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-004aad?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="mailto:nusarabiz@gmail.com">
+    <img src="https://img.shields.io/badge/Email-004aad?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+</div>
 
 ---
 
-### 🚀 About Me
+<!-- ================= ABOUT ME ================= -->
+
+## 👨‍💻 About Me
+
+Hello! I'm **Nusara Nuwanupul**, a Computer Science and Technology undergraduate at **Uva Wellassa University**, passionate about designing, developing, and building innovative software solutions.
+
+I enjoy exploring new technologies, solving real-world problems, and turning ideas into functional applications. My development interests span full-stack applications, backend systems, and database design.
 
 - 🎓 BSc in Computer Science and Technology – Uva Wellassa University
 - 💻 Passionate about Software Development and Full-Stack Development
@@ -19,88 +42,143 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
 
 ---
 
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  Technologies and tools I use to build modern software applications.
+</p>
+
+<table width="100%">
+<tr>
+<td width="30%" align="center">
+
+**💻 Programming Languages**
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,php&theme=dark" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+**🎨 Frontend Development**
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+**⚙️ Backend Development**
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+
+<img src="https://img.shields.io/badge/REST%20APIs-004aad?style=flat-square&logo=fastapi&logoColor=white" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+**🗄️ Databases**
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase&theme=dark" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+**🔧 Tools & Technologies**
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman&theme=dark" />
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-  <h2>🛠️ Tech Stack & Tools</h2>
-  <p>Technologies and tools I use to build modern software applications.</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=007bff&icon_color=007bff" />
 
-  <table width="100%" style="border-collapse: collapse; border-radius: 12px; overflow: hidden;">
-    <thead>
-      <tr>
-        <th align="left" width="30%">Category</th>
-        <th align="left">Technologies & Tools</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>💻 Programming Languages</strong></td>
-        <td>
-          <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-          <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-          <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-        </td>
-      </tr>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=007bff" />
 
-      <tr>
-        <td><strong>🎨 Frontend Development</strong></td>
-        <td>
-          <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-          <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-          <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-        </td>
-      </tr>
+<br/>
 
-      <tr>
-        <td><strong>⚙️ Backend Development</strong></td>
-        <td>
-          <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-          <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white"/>
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>🗄️ Databases</strong></td>
-        <td>
-          <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-          <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>🔧 Tools & Technologies</strong></td>
-        <td>
-          <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-          <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&ring=007bff&fire=007bff&currStreakLabel=007bff" />
 
 </div>
 
+---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=1a1b27&color=70a5fd&line=007bff&point=ffffff&area=true&hide_border=true" />
+
+</div>
 
 ---
 
+<!-- ================= CONNECT ================= -->
 
-### 🤝 Let's Connect!
+## 🤝 Let's Connect!
 
 I'm always happy to connect with developers, exchange ideas, collaborate on projects, and explore new opportunities.
 
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/nusara-nuwanupul?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-- 🌐 Portfolio: [Visit my Portfolio](https://nusarabiz.vercel.app)
-- 📧 Email: nusarabiz@gmail.com
+<div align="center">
 
----
+<a href="https://www.linkedin.com/in/nusara-nuwanupul">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-004aad?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-⭐ *"Building ideas into solutions, one line of code at a time."*
+<a href="https://nusarabiz.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Visit-004aad?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
+<a href="mailto:nusarabiz@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-004aad?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=004aad&style=flat" />
+
+<br/><br/>
+
+### ⭐ Building ideas into solutions, one line of code at a time.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:007bff,100:004aad&height=100&section=footer" />
+
+</div>
