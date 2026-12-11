@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:004aad,100:007bff&height=200&section=header&text=Nusara%20Nuwanupul&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:004aad,100:007bff&height=200&section=header&text=Nusara%20Nuwanupul&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer&descAlignY=58&descSize=20" />
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=Software+Developer;Java+%7C+Python+%7C+JavaScript;Building+Innovative+Software+Solutions;Problem+Solver+%26+Lifelong+Learner" alt="Typing SVG" />
