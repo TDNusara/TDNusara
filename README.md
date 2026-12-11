@@ -50,7 +50,7 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
   Technologies and tools I use to build modern software applications.
 </p>
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <td width="30%" align="center">
 
@@ -121,36 +121,6 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
 
 ---
 
-<!-- ================= GITHUB STATISTICS ================= -->
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=007bff&icon_color=007bff" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=007bff" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&ring=007bff&fire=007bff&currStreakLabel=007bff" />
-
-</div>
-
----
-
-<!-- ================= CONTRIBUTION GRAPH ================= -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=1a1b27&color=70a5fd&line=007bff&point=ffffff&area=true&hide_border=true" />
-
-</div>
-
----
-
 <!-- ================= CONNECT ================= -->
 
 ## 🤝 Let's Connect!
@@ -171,11 +141,6 @@ I'm always happy to connect with developers, exchange ideas, collaborate on proj
 <img src="https://img.shields.io/badge/Gmail-Contact-004aad?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=004aad&style=flat" />
-
-<br/><br/>
 
 ### ⭐ Building ideas into solutions, one line of code at a time.
 
