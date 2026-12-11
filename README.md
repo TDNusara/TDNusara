@@ -3,10 +3,10 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:004aad,100:007bff&height=200&section=header&text=Nusara%20Nuwanupul&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:004aad,100:007bff&height=200&section=header&text=Nusara%20Nuwanupul&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=20" />
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Software+Developer;Java+%7C+Python+%7C+JavaScript;Backend+%26+API+Development;Always+Learning+New+Technologies" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=Software+Developer;Java+%7C+Python+%7C+JavaScript;Building+Innovative+Software+Solutions;Problem+Solver+%26+Lifelong+Learner" alt="Typing SVG" />
 </a>
 
 <p>
@@ -29,12 +29,13 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Nusara Nuwanupul**, a Computer Science and Technology undergraduate at **Uva Wellassa University**, passionate about designing, developing, and building innovative software solutions.
+Hello! I'm **Nusara Nuwanupul**, a Computer Science and Technology undergraduate at **Uva Wellassa University**, passionate about software development, problem-solving, and building innovative software solutions.
 
-I enjoy exploring new technologies, solving real-world problems, and turning ideas into functional applications. My development interests span full-stack applications, backend systems, and database design.
+I enjoy transforming ideas into practical applications, exploring new technologies, and developing efficient, reliable, and user-focused software systems.
 
 - 🎓 BSc in Computer Science and Technology – Uva Wellassa University
-- 💻 Passionate about Software Development and Full-Stack Development
+- 💻 Passionate about Software Development and Software Engineering
+- 🧠 Interested in problem-solving, software design, and system development
 - 🌱 Continuously learning and exploring new technologies
 - 🔧 Experienced in developing web and Java-based applications
 - 🌐 Former Webmaster – IEEE Robotics and Automation Society (IEEE RAS), UWU Student Branch
@@ -47,10 +48,11 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  Technologies and tools I use to build modern software applications.
+  Technologies and tools I use to design, develop, and build software solutions.
 </p>
 
 <table width="100%" align="center">
+
 <tr>
 <td width="30%" align="center">
 
@@ -67,7 +69,7 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
 <tr>
 <td align="center">
 
-**🎨 Frontend Development**
+**🎨 Frontend Technologies**
 
 </td>
 <td>
@@ -80,7 +82,7 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
 <tr>
 <td align="center">
 
-**⚙️ Backend Development**
+**⚙️ Backend Technologies**
 
 </td>
 <td>
@@ -95,7 +97,7 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
 <tr>
 <td align="center">
 
-**🗄️ Databases**
+**🗄️ Database Technologies**
 
 </td>
 <td>
@@ -108,7 +110,7 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
 <tr>
 <td align="center">
 
-**🔧 Tools & Technologies**
+**🔧 Development Tools & Platforms**
 
 </td>
 <td>
@@ -117,6 +119,7 @@ I enjoy exploring new technologies, solving real-world problems, and turning ide
 
 </td>
 </tr>
+
 </table>
 
 ---
@@ -141,6 +144,7 @@ I'm always happy to connect with developers, exchange ideas, collaborate on proj
 <img src="https://img.shields.io/badge/Gmail-Contact-004aad?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
+<br/><br/>
 
 ### ⭐ Building ideas into solutions, one line of code at a time.
 
